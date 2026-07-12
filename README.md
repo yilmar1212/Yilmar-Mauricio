@@ -13,7 +13,7 @@ Me encanta construir cosas que funcionen *y* que se vean bien.
 
 - 🔭 Actualmente trabajando en **proyectos personales** y **freelance**
 - 🌱 Aprendiendo: IA, DevOps, react, animaciones web y más
-- 🎯 Objetivo: Ser mejor cada día (y no romper producción 😅)
+- 🎯 Objetivo: Ser mejor cada día (y no tirarme la bsae de datos 😅)
 - ⚡ Dato curioso: Programo con música épica de fondo como si fuera una película de acción
 
 ---
@@ -21,7 +21,7 @@ Me encanta construir cosas que funcionen *y* que se vean bien.
 ## 🛠️ Tecnologías y herramientas
 
 - 💡 **Lenguajes:** JavaScript · TypeScript · Python · C++
-- ⚛️ **Frontend:** javascript · Vue · HTML/CSS · Tailwind
+- ⚛️ **Frontend:** javascript  · HTML/CSS 
 - 🛠️ **Backend:** Node.js · Express · Django · MongoDB · PostgreSQL
 - 🧪 **Testing:** Jest · Vitest · Cypress
 - 🌐 **Otros:** Git · GitHub · Docker · Linux · VS Code
@@ -31,7 +31,7 @@ Me encanta construir cosas que funcionen *y* que se vean bien.
 
 ## ⚙️ Mi setup
 
-- 🖥️ SO: Windows + WSL / Ubuntu
+- 🖥️ SO: Windows + arch linux (dual boot)
 - 🧠 IDE: VS Code con Prettier, GitLens y Copilot
 - 🌐 Navegador: Brave / Firefox Dev Edition
 - 🎵 Música para programar: Lo-fi, épica instrumental, Synthwave y joji
